@@ -174,7 +174,13 @@ async def password_reset(
     del password_reset_tokens[key]
     return {"msg": "Senha redefinida com sucesso."}
 
-ENTIDADES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "entidades.json")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+
+ENTIDADES_FILE = os.path.join(DATA_DIR, "entidades.json")
+USERS_FILE = os.path.join(DATA_DIR, "users.json")
+OPORTUNIDADES_FILE = os.path.join(DATA_DIR, "oportunidades.json")
+BPMN_EDITOR_STATE_FILE = os.path.join(DATA_DIR, "bpmn_editor_state.json")
 USERS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "users.json")
 OPORTUNIDADES_FILE = os.path.join(
     os.path.dirname(os.path.abspath(__file__)), "oportunidades.json"
